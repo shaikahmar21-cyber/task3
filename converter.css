@@ -1,0 +1,39 @@
+.container{
+    text-align: center;
+    justify-content: center;
+    margin-top: 200px;
+    background-color: beige;
+    width: 500px;
+    margin-left: 450px;
+    height:250px;
+}
+input,select,button{
+    width: 400px;
+    text-align: center;
+}
+button{
+    background-color: aqua;
+    border-radius: 5px;
+    box-shadow:5px 5px ;
+
+}
+button:hover{
+    background-color: blue;
+    cursor: pointer;
+}
+input,select{
+    background-color: bisque;
+    border-radius: 5px;
+    box-shadow: 5px 5px ;
+}
+body{
+    background: linear-gradient(90deg,orange,red);
+    width: 100%;
+}
+.footer{
+    text-align: center;
+    background-color: yellow;
+   margin-top: 250px;
+
+    width: 100%;
+}
